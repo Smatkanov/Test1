@@ -10,3 +10,9 @@ lcllscls,cals,cls,cl,s
 
 
 mkkmkmklmkmkmmkmkm
+wekjfkskjoijoaiejgijeiogjioerjgioklsm
+isejigjewigjweojgjiwoeijiosjlszdvm
+wiejij('gwaegwg]wjgweg'
+       'w'
+       'wegkowekgowekogkowekgeglvkmkmkdsmk'
+       'ekgkkewgokeowkgoewogkoewkgowkeoweokfowek')
